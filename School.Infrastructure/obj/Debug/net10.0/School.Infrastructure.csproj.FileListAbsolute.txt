@@ -1,0 +1,17 @@
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Infrastructure.deps.json
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Infrastructure.runtimeconfig.json
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Infrastructure.dll
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Infrastructure.pdb
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Domain.dll
+D:\Projects\School\School.Infrastructure\bin\Debug\net10.0\School.Domain.pdb
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.AssemblyInfo.cs
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.I.43F417B3.Up2Date
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.dll
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\refint\School.Infrastructure.dll
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.pdb
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\School.Infrastructure.genruntimeconfig.cache
+D:\Projects\School\School.Infrastructure\obj\Debug\net10.0\ref\School.Infrastructure.dll

@@ -1,0 +1,17 @@
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Applications.deps.json
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Applications.dll
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Applications.pdb
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Domain.dll
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Infrastructure.dll
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Domain.pdb
+D:\Projects\School\School.Applications\bin\Debug\net10.0\School.Infrastructure.pdb
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.csproj.AssemblyReference.cache
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.AssemblyInfoInputs.cache
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.AssemblyInfo.cs
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.csproj.CoreCompileInputs.cache
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.A.9B14D4FC.Up2Date
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.dll
+D:\Projects\School\School.Applications\obj\Debug\net10.0\refint\School.Applications.dll
+D:\Projects\School\School.Applications\obj\Debug\net10.0\School.Applications.pdb
+D:\Projects\School\School.Applications\obj\Debug\net10.0\ref\School.Applications.dll
